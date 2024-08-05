@@ -15,3 +15,4 @@ An algorithm is a clear, step-by-step set of instructions designed to solve a pr
 A flowchart is a diagram that shows the steps process or system using symbols and arrows. Each symbol represents a different step or decision, making it easy to understand and follow the sequence of actions needed to complete a task.
 
 ## Examples of Flowchart
+![Addition Flowchart Image](https://github.com/RiteshhVishwakarma/Learn-C/blob/main/learn%20C%20images/Flowcharts%20of%20addition.jpg)
